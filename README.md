@@ -259,15 +259,16 @@ A web application concept for improving waste segregation awareness and househol
 
 ---
 
+
+<!-- GITHUB ACHIEVEMENTS -->
 ## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=muhammed-shmail&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6"/>
+<img width="100%" src="https://gitshine.com/trophy?username=muhammed-shmail&theme=tokyonight&row=1&column=6&no-frame=true&no-bg=true" alt="GitHub Profile Trophies"/>
 
 </div>
 
----
 
 <!-- EDUCATION -->
 ## 🎓 Education
